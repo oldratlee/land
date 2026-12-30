@@ -1,0 +1,37 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Known text files
+*.sh text eol=lf
+*.bash text eol=lf
+mvnw text eol=lf
+Makefile text eol=lf
+Dockerfile text eol=lf
+.git* text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.properties text eol=lf
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+*.java text
+*.json text
+*.md text
+*.xml text
+*.html text
+*.htm text
+*.css text
+*.txt text
+
+# Known binary files
+*.jar binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
+*.exe binary
+*.dll binary
